@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 작품 포트폴리오</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top">🎨 My Portfolio</a>
+    <nav>
+      <a href="#about">소개</a>
+      <a href="#works">작품</a>
+      <a href="#guestbook">방명록</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero" id="about">
+    <div class="avatar">🧑‍💻</div>
+    <h1>안녕하세요, 제 작품 공간에 오신 걸 환영해요!</h1>
+    <p>코딩을 배우며 게임과 3D 작품을 만들고 있어요. 아래 작품을 직접 해 보고, 방명록에 소감을 남겨 주세요.</p>
+    <div class="tags"><span>HTML</span><span>JavaScript</span><span>Canvas</span><span>Three.js</span></div>
+  </section>
+
+  <section id="works">
+    <h2>🗂️ 내 작품</h2>
+    <div class="cards">
+      <a class="card" href="my-arcade/game.html">
+        <div class="thumb t1">🧱</div>
+        <div class="body">
+          <h3>벽돌깨기</h3>
+          <p>공을 튕겨 벽돌을 모두 깨는 클래식 아케이드 게임. 효과음 켜기/끄기를 지원해요.</p>
+          <span class="btn">플레이하기 →</span>
+        </div>
+      </a>
+      <a class="card" href="my-arcade/home-3d.html">
+        <div class="thumb t2">🏠</div>
+        <div class="body">
+          <h3>우리 집 3D 구경하기</h3>
+          <p>거실, 주방, 안방 등 방을 골라 3D로 돌려 보며 집 안을 구경해요.</p>
+          <span class="btn">구경하기 →</span>
+        </div>
+      </a>
+      <a class="card" href="3d%EC%8B%A4%EC%8A%B5/world.html">
+        <div class="thumb t3">🌲</div>
+        <div class="body">
+          <h3>마법 숲의 수호자</h3>
+          <p>Three.js로 만든 3D 미니 RPG. 마법 숲을 탐험하며 수호자가 되어 보세요.</p>
+          <span class="btn">게임 시작 →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="guestbook">
+    <h2>✍️ 방명록</h2>
+    <form class="gb" id="gbForm">
+      <input id="nick" placeholder="닉네임" maxlength="20" required>
+      <textarea id="text" placeholder="작품을 본 소감을 남겨 주세요" maxlength="300" required></textarea>
+      <button class="btn" type="submit">남기기</button>
+    </form>
+    <div class="msgs" id="msgs"></div>
+  </section>
+</main>
+
+<footer>© 2026 My Portfolio · 방명록은 이 브라우저에만 저장돼요</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
